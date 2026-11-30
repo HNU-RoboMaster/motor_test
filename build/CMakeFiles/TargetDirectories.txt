@@ -1,3 +1,0 @@
-D:/RoboMaster/Projects/magazine_test/build/CMakeFiles/magazine_test.elf.dir
-D:/RoboMaster/Projects/magazine_test/build/CMakeFiles/edit_cache.dir
-D:/RoboMaster/Projects/magazine_test/build/CMakeFiles/rebuild_cache.dir
